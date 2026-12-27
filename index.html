@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>morio.dev</title>
+  <meta name="description" content="morio / もりを — Personal portal">
+  <meta property="og:title" content="morio.dev">
+  <meta property="og:description" content="morio / もりを — Personal portal">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://morio.dev/">
+  <meta property="og:image" content="https://morio.dev/avatar-cutout.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@14..32,500;14..32,650;14..32,750;14..32,900&amp;family=Noto+Sans+JP:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./site.config.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div class="page" id="top">
+    <header>
+      <div class="languages" role="group" aria-label="言語">
+        <button type="button" data-lang="ja" aria-pressed="true">JP</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="identity">
+        <div class="poster" aria-hidden="true">
+          <svg class="print" viewBox="0 0 460 236">
+            <circle class="sun" cx="358" cy="129" r="74"/>
+            <path class="orbit" d="M240 213C243 163 333 111 394 128C449 144 389 198 353 170C328 150 386 73 481 68" />
+          </svg>
+          <img src="./avatar-cutout.png" alt="" width="460" height="460" draggable="false">
+          <svg class="rays" viewBox="0 0 54 58">
+            <path d="M5 26 16 4M17 35 45 18M22 50 47 52"/>
+          </svg>
+        </div>
+        <h1>
+          <span class="handle" id="handle">morio</span>
+          <span class="kana" id="kana" lang="ja">もりを</span>
+        </h1>
+        <p id="bio">東京拠点のソフトウェアエンジニア。気になったものを気ままに作っています。</p>
+      </div>
+
+      <div class="index">
+        <section aria-labelledby="worksHeading">
+          <div class="heading">
+            <h2 id="worksHeading">作ったもの</h2>
+            <span id="worksCount" aria-hidden="true">02</span>
+          </div>
+          <div id="works">
+            <article class="work pending">
+              <svg class="mark" aria-hidden="true" style="color: #FF4733"><use href="#puyo-ai-arena"/></svg>
+              <div class="copy">
+                <h3 class="title">Puyo AI Arena<span class="badge">公開準備中</span></h3>
+                <p class="description">ぷよぷよAI同士のレート戦を自動で進行し、リアルタイム観戦や棋譜の再生ができる対戦アリーナ。</p>
+              </div>
+            </article>
+            <article class="work pending">
+              <svg class="mark" aria-hidden="true" style="color: #2E4F86"><use href="#nazoplan"/></svg>
+              <div class="copy">
+                <h3 class="title">nazoplan<span class="badge">公開準備中</span></h3>
+                <p class="description">東京の謎解き公演をえらぶと、移動時間と空き枠からいちばんハシゴできる日とルートを自動計算するPWA。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section aria-labelledby="linksHeading">
+          <div class="heading">
+            <h2 id="linksHeading">ほか</h2>
+            <span id="linksCount" aria-hidden="true">04</span>
+          </div>
+          <nav id="links" aria-labelledby="linksHeading">
+            <a class="link" href="https://github.com/morioprog" target="_blank" rel="noreferrer">
+              <svg class="service" aria-hidden="true"><use href="#github"/></svg>
+              <span class="name">GitHub</span>
+              <span class="account">@morioprog</span>
+              <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+            <a class="link" href="https://x.com/morio_prog" target="_blank" rel="noreferrer">
+              <svg class="service" aria-hidden="true"><use href="#x"/></svg>
+              <span class="name">X</span>
+              <span class="account">@morio_prog</span>
+              <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+            <a class="link" href="https://jp.linkedin.com/in/shota-iwamoto" target="_blank" rel="noreferrer">
+              <svg class="service" aria-hidden="true"><use href="#linkedin"/></svg>
+              <span class="name">LinkedIn</span>
+              <span class="account">Shota Iwamoto</span>
+              <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+            <a class="link" href="https://blog.morio.dev" target="_blank" rel="noreferrer">
+              <svg class="service" aria-hidden="true"><use href="#blog"/></svg>
+              <span class="name">Blog</span>
+              <span class="account">blog.morio.dev</span>
+              <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+          </nav>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="local-time">
+        <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true">
+          <circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path id="hour" d="M10 10V6"/>
+          <path id="minute" d="M10 10V3.5"/>
+        </svg>
+        <span id="place">東京</span>
+        <time id="tokyo"></time>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Original project marks and navigation symbols -->
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M4 20 20 4M4 4h16v16" stroke="currentColor" stroke-width="2.1" fill="none"/>
+    </symbol>
+    <symbol id="nazoplan" viewBox="0 0 48 48">
+      <path fill="#ff592e" d="M2 10 17 4v34L2 44z"/>
+      <path fill="#ffab23" d="m17 4 14 6v34l-14-6z"/>
+      <path fill="#ff592e" d="M31 10 46 4v34l-15 6z"/>
+      <path d="m8 31 9-12 14 8 9-12" stroke="#fff" stroke-width="3" fill="none"/>
+      <circle cx="39.5" cy="15" r="4" fill="#fff"/>
+    </symbol>
+    <symbol id="puyo-ai-arena" viewBox="0 0 48 48">
+      <circle cx="13" cy="14" r="11" fill="#32bf83"/>
+      <circle cx="35" cy="14" r="11" fill="#3563ff"/>
+      <path d="M13 46a11 11 0 0 1 0-22h22a11 11 0 0 1 0 22Z" fill="#3563ff"/>
+      <g fill="#fff">
+        <ellipse cx="10" cy="14" rx="2" ry="4"/>
+        <ellipse cx="16" cy="14" rx="2" ry="4"/>
+        <ellipse cx="32" cy="34" rx="2" ry="4"/>
+        <ellipse cx="38" cy="34" rx="2" ry="4"/>
+      </g>
+    </symbol>
+    <symbol id="project" viewBox="0 0 48 48">
+      <path fill="currentColor" d="M19 2h10v12l10-6 5 9-10 6 10 6-5 9-10-6v13H19V32L9 38l-5-9 10-6-10-6 5-9 10 6Z"/>
+    </symbol>
+    <symbol id="blog" viewBox="0 0 24 24">
+      <path d="M3 4Q8 3 12 6q4-3 9-2v16q-5-1-9 1-4-2-9-1ZM12 6v15" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="x" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" d="M2 2h6.3l5 6.9L19.2 2h2.6l-7.3 8.5L22.7 22h-6.4l-5.5-7.6L4.3 22H1.7l7.9-9.2ZM5.5 3.8l11.7 16.4h2L7.5 3.8Z"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.55v-2.12c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.95.1-.75.4-1.25.73-1.53-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.47.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.76.12 3.05.73.81 1.18 1.84 1.18 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.13c0 .3.2.66.79.55A11.5 11.5 0 0 0 12 .8"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2ZM4.2 9.5h3.2V20H4.2ZM3.9 6a1.9 1.9 0 1 0 3.8 0 1.9 1.9 0 1 0-3.8 0ZM10 9.5V20h3.3v-5.3c0-3.3 3.6-3.4 3.6 0V20h3.2v-6c0-5.2-4.7-5.9-6.9-3.2V9.5Z"/>
+    </symbol>
+  </svg>
+</body>
+</html>
