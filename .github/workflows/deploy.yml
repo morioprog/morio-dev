@@ -29,7 +29,7 @@ jobs:
       - name: Assemble site artifact
         run: |
           mkdir -p _site
-          cp index.html styles.css app.js site.config.js avatar-cutout.png favicon.svg CNAME .nojekyll _site/
+          cp index.html styles.css app.js site.config.js avatar-cutout.png favicon.ico favicon.png apple-touch-icon.png CNAME .nojekyll _site/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
